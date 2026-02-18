@@ -104,6 +104,28 @@ code {
     }
 }
 
+/* ═══ Glassmorphism Cards ═══ */
+.glass-card {
+    background: rgba(29, 29, 34, 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(142, 209, 252, 0.12);
+    border-radius: 16px;
+    position: relative;
+}
+
+.glass-card-hover {
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.glass-card-hover:hover {
+    transform: translateY(-4px);
+    border-color: rgba(142, 209, 252, 0.22);
+    box-shadow: 0 8px 40px rgba(0, 103, 255, 0.12);
+}
+
 @layer base {
     [data-debug-wrapper="true"] {
         display: contents !important;
